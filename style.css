@@ -1,0 +1,115 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.controls {
+    margin: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.instructions {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(25, 1fr);
+    gap: 2px;
+    max-width: 850px;
+    margin: auto;
+    background: #94a3b8;
+    border: 2px solid #94a3b8;
+}
+
+.node {
+    aspect-ratio: 1;
+    background: white;
+    cursor: pointer;
+}
+
+.start {
+    background: #22c55e;
+}
+
+.end {
+    background: #ef4444;
+}
+
+.wall {
+    background: #1e293b;
+}
+
+.visited {
+    background: #facc15;
+}
+
+.path {
+    background: #3b82f6;
+}
+
+#message {
+    margin-top: 20px;
+    color: #334155;
+}
+
+@media(max-width: 600px) {
+    body {
+        padding: 15px 5px;
+    }
+
+    .instructions {
+        gap: 10px;
+    }
+
+    #grid {
+        gap: 1px;
+    }
+}

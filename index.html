@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shortest Path Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Shortest Path Finder</h1>
+        <p>Visualize Dijkstra's Algorithm</p>
+
+        <div class="controls">
+            <button id="startBtn">Start Algorithm</button>
+            <button id="resetBtn">Reset Grid</button>
+            <button id="clearBtn">Clear Path</button>
+        </div>
+
+        <div class="instructions">
+            <span>🟢 Start Node</span>
+            <span>🔴 End Node</span>
+            <span>⬛ Obstacle</span>
+            <span>🟡 Visited</span>
+            <span>🔵 Shortest Path</span>
+        </div>
+
+        <div id="grid"></div>
+
+        <h3 id="message">Click on the grid to add obstacles.</h3>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
